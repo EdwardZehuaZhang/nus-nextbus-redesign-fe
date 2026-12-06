@@ -32,3 +32,8 @@ nus-nextbus-redesign-c61de1c9ba92.json
 .vercel
 
 .env.local
+
+# Build outputs
+*.ipa
+*.apk
+*.aab

@@ -66,7 +66,7 @@ async function fetchAllRoutes() {
   const json = JSON.stringify(allRoutes, null, 2);
   
   // Save to root directory
-  const rootPath = path.join(__dirname, 'route-checkpoints.json');
+  const rootPath = path.join(__dirname, '..', 'route-checkpoints.json');
   fs.writeFileSync(rootPath, json, 'utf8');
   console.log(`\n✅ Saved to ${rootPath}`);
   
