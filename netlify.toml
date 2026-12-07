@@ -1,0 +1,11 @@
+# Temporary web host while the personal Vercel team is paused (until 4 Jan 2027).
+# Netlify site: nusmaps-app (https://nusmaps-app.netlify.app).
+# Build the web export into dist, then deploy dist to that site.
+[build]
+  publish = "dist"
+
+# Single-page app: every path loads index.html.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
