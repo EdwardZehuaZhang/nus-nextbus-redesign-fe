@@ -9,29 +9,30 @@
       "distribution": "store",
       "pnpm": "9.12.3",
       "ios": {
-        "image": "latest"
+        "image": "auto"
       },
       "android": {
         "buildType": "app-bundle",
-        "image": "latest"
+        "image": "auto"
       },
       "env": {
         "EXPO_NO_DOTENV": "1",
         "APP_ENV": "production",
         "FLIPPER_DISABLE": "1",
         "SENTRY_ALLOW_FAILURE": "true"
-      }
+      },
+      "autoIncrement": true
     },
     "staging": {
       "channel": "staging",
       "distribution": "internal",
       "pnpm": "9.12.3",
       "ios": {
-        "image": "latest"
+        "image": "auto"
       },
       "android": {
         "buildType": "apk",
-        "image": "latest"
+        "image": "auto"
       },
       "env": {
         "APP_ENV": "staging",
@@ -44,10 +45,10 @@
       "distribution": "internal",
       "pnpm": "9.12.3",
       "ios": {
-        "image": "latest"
+        "image": "auto"
       },
       "android": {
-        "image": "latest"
+        "image": "auto"
       },
       "env": {
         "APP_ENV": "development",
@@ -62,7 +63,7 @@
       "pnpm": "9.12.3",
       "ios": {
         "simulator": false,
-        "image": "latest",
+        "image": "auto",
         "buildConfiguration": "Release"
       },
       "env": {
@@ -76,10 +77,10 @@
       "environment": "production",
       "ios": {
         "simulator": true,
-        "image": "latest"
+        "image": "auto"
       },
       "android": {
-        "image": "latest"
+        "image": "auto"
       },
       "env": {
         "APP_ENV": "production",

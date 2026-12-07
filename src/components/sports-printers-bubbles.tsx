@@ -48,6 +48,9 @@ interface SportsAndPrintersBubblesProps {
   heightAnimation?: Animated.Value;
   MIN_HEIGHT?: number;
   MAX_HEIGHT?: number;
+  /** Extra distance from the screen bottom, for a floating panel. */
+  bottomOffset?: number;
+  left?: number;
 }
 
 export const SportsAndPrintersBubbles: React.FC<
@@ -58,6 +61,8 @@ export const SportsAndPrintersBubbles: React.FC<
   heightAnimation,
   MIN_HEIGHT = 87,
   MAX_HEIGHT = 804,
+  bottomOffset = 0,
+  left = 8,
 }) => {
   const handleToggle = (filterId: string) => {
     onFilterChange({
@@ -87,15 +92,15 @@ export const SportsAndPrintersBubbles: React.FC<
     : MIN_HEIGHT + 8; // Default fallback in pixels
 
   const animatedTranslateY = typeof animatedBottom === 'number'
-    ? -animatedBottom
-    : Animated.multiply(animatedBottom, -1);
+    ? -(animatedBottom + bottomOffset)
+    : Animated.multiply(Animated.add(animatedBottom, bottomOffset), -1);
 
   return (
     <Animated.View
       style={{
         position: 'absolute',
         bottom: 0,
-        left: 8,
+        left,
         flexDirection: 'row',
         gap: 8,
         zIndex: 10,

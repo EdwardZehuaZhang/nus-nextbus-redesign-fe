@@ -28,6 +28,13 @@ export const formatArrivalTime = (time: number | string): string => {
     return '1 m';
   }
 
+  // An hour or more (e.g. the first bus after the night break): "6h 12m"
+  if (minutes >= 60) {
+    const hours = Math.floor(minutes / 60);
+    const rest = minutes % 60;
+    return rest === 0 ? `${hours}h` : `${hours}h ${rest}m`;
+  }
+
   // Multiple minutes
   return `${minutes} m`;
 };
