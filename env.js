@@ -36,7 +36,7 @@ require('dotenv').config({
 // TODO: Replace these values with your own
 
 const BUNDLE_ID = 'com.edwardzhang.nusnextbus'; // ios bundle id
-const PACKAGE = 'com.edwardzehuazhang.nusmaps'; // android package name
+const PACKAGE = 'com.nusmaps.app'; // android package name
 const NAME = 'NUS-Maps'; // app name
 const EXPO_ACCOUNT_OWNER = 'edwardzehuazhang'; // expo account owner
 const EAS_PROJECT_ID = '52efcc10-65b2-4756-92c9-b44bcacf373e'; // eas project id
