@@ -46,13 +46,6 @@ export default function TabLayout() {
           animation: 'slide_from_right',
         }}
       />
-      <Stack.Screen
-        name="turn-by-turn-navigation"
-        options={{
-          title: 'Turn by Turn Navigation',
-          headerShown: false,
-        }}
-      />
     </Stack>
   );
 }
